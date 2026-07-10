@@ -6,3 +6,32 @@
         <title>Snake Game</title>
         <link rel="stylesheet" href="style.css">
     </head>
+    <body>
+
+        <div class="game-container">
+            <head class="game-header">
+                <h1>SNAKE</h1>
+                <div class="score-board">
+                    <div>SCORE: <span id="current-score">0</span></div>
+                    <div>BEST: <span id="high-score">0</span></div>
+                </div>
+            </header>
+
+            <main class="canvas-wrapper">
+                <canvas id="gameCanvas" width="400" height="400"></canvas>
+
+                <div id="overlay" class="overlay">
+                    <div class="overlay-content">
+                        <p id="overlay-text">PRESS SPACE TO START</p>
+                    </div>
+                </div>
+            </main>
+
+            <footer class="controls-hint">
+                <p>USE WASD OR ARROW KEYS TO NAVIGATE</p>
+            </footer>
+        </div>
+
+        <script src="script.js"></script>
+    </body>
+</htmk>
